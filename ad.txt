@@ -1,0 +1,6 @@
+XT
+# Replace pub-XXXXXXXXXXXXXXXX with your real AdSense publisher ID.
+# This file MUST be served at https://yourdomain.com/ads.txt (domain root),
+# not inside a subfolder, or AdSense/exchanges will flag it as missing.
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+ 
